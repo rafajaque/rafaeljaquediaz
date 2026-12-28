@@ -2,15 +2,15 @@
 export const site = {
   name: 'Rafael Andrés Jaque Díaz',
   shortName: 'Rafael Jaque',
-  role: 'Ingeniero Informático · Gestor de Proyectos Tecnológicos',
+  role: 'Técnico en Programación y Análisis de Sistemas · Soporte TI, datos y CCTV',
   location: 'Chile',
   email: 'rafajaqued@gmail.com',
   phone: '+56 9 7495 8527',
   phoneHref: 'tel:+56974958527',
   description:
-    'Ingeniero Informático y Gestor de Proyectos Tecnológicos enfocado en integración de sistemas, seguridad integral y decisiones basadas en datos.',
+    'Técnico titulado en Programación y Análisis de Sistemas y egresado de Ingeniería en Informática, con experiencia en soporte TI, análisis de datos y videovigilancia.',
   profile:
-    'Soy Gestor de Proyectos Tecnológicos e Ingeniero Informático, enfocado en crear valor a través de la integración de sistemas y la seguridad integral. Analizo problemas complejos desde una perspectiva multidisciplinaria para implementar soluciones que incrementen la productividad organizacional. Mi enfoque combina gestión estratégica, trabajo ágil y decisiones basadas en datos.',
+    'Técnico titulado en Programación y Análisis de Sistemas y egresado de Ingeniería en Informática. Tengo experiencia en soporte a usuarios, presencial y remoto: equipos Windows, impresoras, redes, y cuentas en Microsoft 365 y Active Directory. También he trabajado con sistemas ERP, análisis de datos y videovigilancia.',
 }
 export const socials = [
   { label: 'GitHub', handle: '@rafajaque', href: 'https://github.com/rafajaque' },
@@ -23,7 +23,7 @@ export const experience = [
     period: 'Ene. 2026 – jul. 2026',
     duration: '7 meses',
     description:
-      'Análisis de información operativa en el área de selectores ópticos mediante el uso de sistemas ERP y scripts en Python. Envío de datos de análisis en tiempo real a un asistente de inteligencia artificial para apoyar la interpretación de la información y el seguimiento de los procesos.',
+      'Análisis de información operativa en el área de selectores ópticos mediante el uso de sistemas ERP y scripts en Python. Envío de datos de análisis en tiempo real a un asistente de inteligencia artificial para apoyar la interpretación de la información y el seguimiento de los procesos. Gestión de cuentas y soporte a usuarios en Microsoft 365 y Active Directory.',
     areas: ['ERP', 'Python', 'Análisis en tiempo real', 'Asistentes de IA'],
     employment: 'Jornada completa',
     location: 'San Fernando, Chile',
@@ -35,7 +35,7 @@ export const experience = [
     period: 'May. 2025 – ene. 2026',
     duration: '9 meses',
     description:
-      'Gestión y análisis de información operativa mediante sistemas ERP, plataformas en la nube, Excel y herramientas de inteligencia de negocios (BI). Organización, procesamiento y visualización de datos para apoyar el seguimiento de procesos y la elaboración de información para la toma de decisiones.',
+      'Gestión y análisis de información operativa mediante sistemas ERP, plataformas en la nube, Excel y herramientas de inteligencia de negocios (BI). Organización, procesamiento y visualización de datos para apoyar el seguimiento de procesos y la elaboración de información para la toma de decisiones. Gestión de cuentas y soporte a usuarios en Microsoft 365 y Active Directory.',
     areas: ['ERP', 'Plataformas en la nube', 'Excel', 'Inteligencia de negocios (BI)'],
     employment: 'Jornada completa',
     location: 'Chimbarongo, Chile',
@@ -47,7 +47,7 @@ export const experience = [
     period: 'Feb. 2024 – mar. 2025',
     duration: '1 año y 2 meses',
     description:
-      'Desarrollo de páginas web y soporte informático para las necesidades del municipio. Diagnóstico y reparación de computadores, configuración de equipos y sistemas, y administración de bases de datos, combinando tareas de desarrollo con la atención de requerimientos técnicos.',
+      'Desarrollo de páginas web y soporte informático para las necesidades del municipio. Diagnóstico y reparación de computadores, configuración de equipos y sistemas, administración de cuentas en Microsoft 365 y Active Directory, y administración de bases de datos, combinando tareas de desarrollo con la atención de requerimientos técnicos.',
     areas: ['Desarrollo web', 'Administración de bases de datos', 'Reparación de computadores', 'Configuración de sistemas'],
     employment: 'Jornada completa',
     location: 'Chile',
@@ -81,12 +81,12 @@ export const experience = [
 export const skills = [
   { title: 'Programación', items: ['Java', 'Python', 'Kotlin', 'SQL', 'JavaScript'] },
   { title: 'Desarrollo y herramientas', items: ['Android Studio', 'Visual Studio Code', 'Firebase', 'GitHub', 'Manejo de ERP'] },
-  { title: 'Sistemas y plataformas', items: ['Windows', 'Google Console', 'Microsoft Office', 'Power BI'] },
+  { title: 'Sistemas y plataformas', items: ['Windows', 'Microsoft 365', 'Active Directory', 'Google Console', 'Microsoft Office', 'Power BI'] },
   { title: 'Metodologías y prácticas', items: ['Control de versiones', 'Prototipado', 'Trabajo ágil', 'Análisis de requerimientos'] },
 ]
 export const education = [
-  { title: 'Ingeniería en Informática', detail: 'Mención Desarrollo de Sistemas' },
-  { title: 'Programador Analista', detail: '2024 · Egresado con Excelencia Académica' },
+  { title: 'Técnico en Programación y Análisis de Sistemas', detail: 'IP AIEP · 2024 · Titulado con Excelencia Académica' },
+  { title: 'Ingeniería de Ejecución en Informática', detail: 'IP AIEP · 2026 · Egresado, mención Desarrollo de Sistemas' },
 ]
 
 export type GitHubProject = {

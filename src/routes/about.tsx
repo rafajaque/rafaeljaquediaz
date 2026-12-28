@@ -53,7 +53,7 @@ function About() {
           </ul>
           <div className="mt-6 border-t border-ink/15 pt-6">
             <p className="label text-azul">Idiomas</p>
-            <p className="mt-3 text-xl">Inglés avanzado · fluido</p>
+            <p className="mt-3 text-xl">Inglés intermedio</p>
           </div>
         </div>
       </section>

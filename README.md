@@ -1,6 +1,6 @@
 # Rafael Andrés Jaque Díaz — Portafolio
 
-Portafolio profesional de Rafael Jaque, Ingeniero Informático y Gestor de Proyectos Tecnológicos. El sitio presenta su experiencia en análisis de datos y procesos, soporte TI, seguridad electrónica e integración de sistemas. Todo el contenido está basado en su CV.
+Portafolio profesional de Rafael Jaque, técnico titulado en Programación y Análisis de Sistemas y egresado de Ingeniería en Informática. El sitio presenta su experiencia en análisis de datos y procesos, soporte TI, seguridad electrónica e integración de sistemas. Todo el contenido está basado en su CV.
 
 El diseño conserva la identidad visual azul del proyecto original y suma un acento naranja cálido para acciones importantes. Degradados suaves, superficies translúcidas, sombras difusas y geometrías ambientales aportan profundidad sin reducir la legibilidad. La insignia oficial **Google Data-Driven Decision Making** mantiene sus colores originales.
 
@@ -12,7 +12,7 @@ El diseño conserva la identidad visual azul del proyecto original y suma un ace
 - **Experiencia** (`/projects`) — línea de tiempo animada entre 2018 y 2026, con cargos, empresas, duración, funciones y tecnologías que aparecen progresivamente con el desplazamiento.
 - **Proyectos** (`/proyectos`) — caso de estudio interactivo de Colchagua, filtros animados por tecnología y tarjetas expandibles para los repositorios públicos, con desafío, enfoque, estado, tecnologías y datos verificables.
 - **Certificaciones** (`/gallery`) — 34 certificaciones y 229,5 horas de formación, con tarjetas que responden al cursor, fecha, PDF y enlace público de Coursera cuando está disponible.
-- **Sobre mí** (`/about`) — perfil profesional, formación académica, habilidades técnicas e inglés avanzado.
+- **Sobre mí** (`/about`) — perfil profesional, formación académica, habilidades técnicas e inglés intermedio.
 - **Contacto** (`/contact`) — correo, teléfono, GitHub, LinkedIn y formulario de contacto mediante Netlify Forms.
 
 Las rutas `/projects` y `/gallery` se conservan para mantener compatibles los enlaces existentes, aunque ahora representan experiencia y certificaciones.

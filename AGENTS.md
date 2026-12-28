@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Personal portfolio for Rafael Andrés Jaque Díaz, an IT engineer and technology project manager. TanStack Start + React 19 + Tailwind 4, configured for Netlify.
+Personal portfolio for Rafael Andrés Jaque Díaz, a systems programming and analysis technician (titulado) who also completed informatics engineering coursework (egresado, no degree title yet). TanStack Start + React 19 + Tailwind 4, configured for Netlify.
 
 ## Content
 
